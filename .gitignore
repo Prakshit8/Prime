@@ -1,0 +1,10 @@
+.env
+app/.env
+token.json
+app/token.json
+credentials.json
+app/credentials.json
+*.pyc
+__pycache__/
+.venv/
+data/*.json
